@@ -1,10 +1,10 @@
 import * as pdfjs from 'pdfjs-dist';
-// @ts-ignore - vite resolves the worker as a local file URL (bundled, no network)
-import workerUrl from 'pdfjs-dist/build/pdf.worker.min.js?url';
+// @ts-ignore - the worker is bundled as text and started from a blob URL (no network, works from a local file)
+import workerCode from 'pdfjs-dist/build/pdf.worker.min.js?raw';
 import { uid } from '../model/animate';
 import { Asset, ImageLayer } from '../model/types';
 
-(pdfjs as any).GlobalWorkerOptions.workerSrc = workerUrl;
+(pdfjs as any).GlobalWorkerOptions.workerSrc = URL.createObjectURL(new Blob([workerCode], { type: 'text/javascript' }));
 
 export function readAsDataUrl(file: Blob): Promise<string> {
   return new Promise((res, rej) => {

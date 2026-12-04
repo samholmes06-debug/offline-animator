@@ -155,7 +155,7 @@ export function App() {
       <div className="right"><Inspector /></div>
       <div className="time"><Timeline /></div>
       <div className="status">
-        <span className="badge" title="All network requests are blocked. Nothing leaves this computer.">Offline{info ? ` · ${info.blockedRequests} blocked` : ''}</span>
+        <span className="badge" title="All network requests are blocked. Nothing leaves this computer.">Offline{info && !api?.web ? ` · ${info.blockedRequests} blocked` : ''}</span>
         <span>{filePath ? filePath : 'Unsaved project'}{dirty ? ' •' : ''}</span>
         <span className="grow">{status}</span>
         <span>{globalT.toFixed(2)}s</span>

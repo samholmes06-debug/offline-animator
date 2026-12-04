@@ -105,7 +105,18 @@ export function Toolbar({ onPdf, onExport }: { onPdf: (f: File) => void; onExpor
         {styles.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}
         {!styles.length && <option value="">No style packs found</option>}
       </select>
-      <button onClick={() => api.openStylesFolder()} title="Open the folder where you can add your own style packs">Styles folder</button>
+      {api?.web ? (
+        <button title="Load a style pack folder (style.json, fonts, chrome.svg)" onClick={async () => {
+          try {
+            const extra = await api.loadStyleFolder();
+            const { registerFonts } = await import('./App');
+            await registerFonts(extra);
+            const all = await api.listStyles();
+            useStore.getState().setStyles(all);
+            useStore.getState().setStatus('Style pack loaded. Pick it from the Style list.');
+          } catch (e: any) { useStore.getState().setStatus(e.message); }
+        }}>Load style…</button>
+      ) : <button onClick={() => api.openStylesFolder()} title="Open the folder where you can add your own style packs">Styles folder</button>}
       <button className="primary" onClick={onExport}>Export</button>
     </div>
   );

@@ -11,7 +11,8 @@
     "start": "electron .",
     "test": "vitest run",
     "dist:win": "npm run build && electron-builder --win --x64 --publish never",
-    "dist:win:installer": "npm run build && electron-builder --win nsis --x64 --publish never"
+    "dist:win:installer": "npm run build && electron-builder --win nsis --x64 --publish never",
+    "build:web": "tsc --noEmit && vite build --mode web && node -e \"require('fs').renameSync('dist-web/index.html','dist-web/Offline Animator.html')\""
   },
   "build": {
     "appId": "local.offline.animator",
@@ -46,7 +47,10 @@
   "dependencies": {
     "@fontsource/barlow-condensed": "^5.3.0",
     "@fontsource/inter": "^5.3.0",
+    "fflate": "^0.8.3",
     "ffmpeg-static": "^5.3.0",
+    "gifenc": "^1.0.3",
+    "mp4-muxer": "^5.2.2",
     "pdfjs-dist": "^3.11.174",
     "qrcode": "^1.5.4",
     "react": "^18.3.1",
@@ -66,6 +70,7 @@
     "esbuild": "^0.28.2",
     "typescript": "^5.9.3",
     "vite": "^5.4.21",
+    "vite-plugin-singlefile": "^2.3.4",
     "vitest": "^2.1.9",
     "wait-on": "^9.5.1"
   }

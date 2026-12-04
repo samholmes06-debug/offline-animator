@@ -50,7 +50,18 @@ Install the style's fonts on the computer that runs After Effects, so the text l
 - Projects save to `.oanim` files wherever you choose, with images embedded. `.gitignore` keeps projects and exports
   out of this repository.
 
-## Using it (Windows)
+## Using it with no install (browser version)
+
+Run `npm run build:web` to create `dist-web/Offline Animator.html`. That one file holds the whole app, so copy it
+anywhere and double-click it to open it in Edge or Chrome. It stays offline because the page's security policy blocks
+every network connection. The browser version differs from the desktop app in a few ways:
+
+- **Video:** MP4 uses the browser's built-in H.264 encoder, and a voiceover is added when the browser supports AAC.
+- **Transparency:** instead of a MOV, you get transparent output as a zip of PNG frames.
+- **Saving:** Save uses the browser's "Save as" dialog. Older browsers download the file instead.
+- **Styles:** **Load style…** adds a style pack folder for the current session.
+
+## Using it (Windows desktop app)
 
 Download the installer or the zip from the GitHub release. Alternatively, build it yourself:
 

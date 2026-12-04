@@ -56,13 +56,13 @@ export function ExportDialog({ onClose }: { onClose: () => void }) {
     <div className="modal-bg">
       <div className="modal">
         <h2>Export</h2>
-        <div className="small muted">Rendered on this computer with the bundled FFmpeg. Nothing is uploaded.</div>
+        <div className="small muted">{api?.web ? "Rendered on this computer by your browser's built-in encoder. Nothing is uploaded." : 'Rendered on this computer with the bundled FFmpeg. Nothing is uploaded.'}</div>
         <div className="field"><label>Format</label>
           <select value={format} onChange={(e) => setFormat(e.target.value as any)}>
             <option value="mp4">MP4 video (H.264), for PowerPoint, web and email</option>
-            <option value="mov">MOV with transparency (ProRes 4444), for overlays in editing software</option>
+            {!api?.web && <option value="mov">MOV with transparency (ProRes 4444), for overlays in editing software</option>}
             <option value="gif">Animated GIF</option>
-            <option value="png">PNG image sequence</option>
+            <option value="png">{api?.web ? 'PNG image sequence with transparency (zip)' : 'PNG image sequence'}</option>
             <option value="ae">After Effects project (.jsx build script + artwork)</option>
           </select>
         </div>

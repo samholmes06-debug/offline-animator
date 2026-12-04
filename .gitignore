@@ -9,3 +9,4 @@ projects/
 *.mp4
 *.mov
 *.gif
+dist-web/
