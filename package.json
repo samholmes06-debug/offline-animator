@@ -10,7 +10,8 @@
     "build": "tsc --noEmit && vite build && node scripts/build-electron.mjs",
     "start": "electron .",
     "test": "vitest run",
-    "dist:win": "npm run build && electron-builder --win --x64"
+    "dist:win": "npm run build && electron-builder --win --x64 --publish never",
+    "dist:win:installer": "npm run build && electron-builder --win nsis --x64 --publish never"
   },
   "build": {
     "appId": "local.offline.animator",
@@ -30,7 +31,6 @@
     ],
     "win": {
       "target": [
-        "nsis",
         "zip"
       ],
       "signAndEditExecutable": false
@@ -38,6 +38,9 @@
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true
+    },
+    "directories": {
+      "output": "release"
     }
   },
   "dependencies": {
