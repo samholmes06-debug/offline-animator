@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <g id="Corner_swoosh" data-name="Corner swoosh">
+    <path d="M1440 0 C1520 0 1530 70 1600 110 C1640 132 1680 140 1920 140 L1920 0 Z" fill="#d7f425"/>
+    <path d="M1478 0 C1550 0 1556 62 1620 98 C1656 118 1700 124 1920 124 L1920 0 Z" fill="#ffffff"/>
+  </g>
+  <g id="Logo_box" data-name="Logo box">
+    <rect x="1680" y="28" width="196" height="64" rx="6" fill="none" stroke="#9fb9b6" stroke-width="2"/>
+    <text x="1778" y="68" text-anchor="middle" font-family="Inter" font-size="18" letter-spacing="4" fill="#9fb9b6">LOGO</text>
+  </g>
+  <g id="Footer" data-name="Footer legal line">
+    <text x="60" y="1056" font-family="Inter" font-size="13" fill="#ffffff" fill-opacity="0.45">Document reference and date of preparation placeholder. For UK healthcare professionals only.</text>
+  </g>
+</svg>

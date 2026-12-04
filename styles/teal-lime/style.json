@@ -1,0 +1,37 @@
+{
+  "id": "teal-lime",
+  "name": "Teal & Lime (business case)",
+  "palette": {
+    "bg": "#0c3a43",
+    "primary": "#d7f425",
+    "accent": "#1cb5c4",
+    "card": "#12535b",
+    "cardLight": "#f4f8f6",
+    "text": "#ffffff",
+    "textDark": "#0c3a43",
+    "muted": "#a9cbc7",
+    "track": "rgba(255,255,255,0.12)"
+  },
+  "headingFont": "Barlow Condensed",
+  "bodyFont": "Inter",
+  "fonts": [
+    { "family": "Barlow Condensed", "weight": 600, "style": "normal", "file": "fonts/barlow-condensed-latin-600-normal.woff2" },
+    { "family": "Barlow Condensed", "weight": 600, "style": "italic", "file": "fonts/barlow-condensed-latin-600-italic.woff2" },
+    { "family": "Barlow Condensed", "weight": 800, "style": "normal", "file": "fonts/barlow-condensed-latin-800-normal.woff2" },
+    { "family": "Barlow Condensed", "weight": 800, "style": "italic", "file": "fonts/barlow-condensed-latin-800-italic.woff2" },
+    { "family": "Inter", "weight": 400, "style": "normal", "file": "fonts/inter-latin-400-normal.woff2" },
+    { "family": "Inter", "weight": 600, "style": "normal", "file": "fonts/inter-latin-600-normal.woff2" },
+    { "family": "Inter", "weight": 700, "style": "normal", "file": "fonts/inter-latin-700-normal.woff2" }
+  ],
+  "background": {
+    "kind": "gradient",
+    "stops": ["#0a4d57", "#155454", "#1d5a4c"],
+    "angle": 120,
+    "glows": [
+      { "x": 1500, "y": 1020, "r": 700, "color": "#b6e021", "opacity": 0.55, "drift": 30 },
+      { "x": 150, "y": 60, "r": 600, "color": "#16a3b0", "opacity": 0.35, "drift": 20 }
+    ]
+  },
+  "defaults": { "inDuration": 0.7, "outDuration": 0.45, "stagger": 0.18, "ease": [0.16, 1, 0.3, 1] },
+  "chrome": "chrome.svg"
+}

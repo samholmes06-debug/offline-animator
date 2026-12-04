@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-electron/
+release/
+*.log
+# Never commit client projects or exports
+projects/
+*.oanim
+*.mp4
+*.mov
+*.gif
