@@ -1,5 +1,8 @@
 # Offline Animator
 
+> **To use the app, open `Offline Animator.html`** (double-click it, and it opens in Edge or Chrome).
+> `index.html` is the source code for developers and shows a blank page if you open it directly.
+
 A desktop motion graphics editor for animating infographics. It runs fully offline: no AI, no cloud, no network calls.
 Your artwork never leaves your computer.
 
